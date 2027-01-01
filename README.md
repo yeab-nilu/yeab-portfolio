@@ -97,10 +97,10 @@ exploring the space.
 I'm interested in connecting with developers, collaborating on projects, and
 exploring internship opportunities.
 
-- **Email:** yabsiradelegne@gmail.com
+- **Email:** yabsiradelelegne@gmail.com
 - **GitHub:** [@yeab-nilu](https://github.com/yeab-nilu)
 - **Portfolio:** [Visit my website](https://portfolio-jade-ten-99.vercel.app)
-- **LinkedIn:** [Yeabsera Yetagesu](https://www.linkedin.com/in/yabsera-yetagesu-69b523391/)
+- **LinkedIn:** [Yeabsera Yetagesu](https://www.linkedin.com/in/yeabsera-yetagesu-69b523391/)
 
 ---
 
